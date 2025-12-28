@@ -6,13 +6,33 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B2B7180C0492F6B2F2C45FE0 /* Pods_IntervieWiz.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A739DEAC88A0A1FE4657AE50 /* Pods_IntervieWiz.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		34926D84B4468C09C90E99F2 /* Pods-IntervieWiz.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IntervieWiz.release.xcconfig"; path = "Target Support Files/Pods-IntervieWiz/Pods-IntervieWiz.release.xcconfig"; sourceTree = "<group>"; };
+		949253CED6901FD753EE042F /* Pods-IntervieWiz.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IntervieWiz.debug.xcconfig"; path = "Target Support Files/Pods-IntervieWiz/Pods-IntervieWiz.debug.xcconfig"; sourceTree = "<group>"; };
+		A739DEAC88A0A1FE4657AE50 /* Pods_IntervieWiz.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_IntervieWiz.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		BF93F3862EB5D41D00CD5934 /* IntervieWiz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IntervieWiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		BFF085D12EC9DA5F006D1894 /* Exceptions for "IntervieWiz" folder in "IntervieWiz" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = BF93F3852EB5D41D00CD5934 /* IntervieWiz */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		BF93F3882EB5D41D00CD5934 /* IntervieWiz */ = {
+		BFF085C62EC9DA5E006D1894 /* IntervieWiz */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				BFF085D12EC9DA5F006D1894 /* Exceptions for "IntervieWiz" folder in "IntervieWiz" target */,
+			);
 			path = IntervieWiz;
 			sourceTree = "<group>";
 		};
@@ -23,17 +43,28 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B2B7180C0492F6B2F2C45FE0 /* Pods_IntervieWiz.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		6CFDB5C882088AF065BB5927 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A739DEAC88A0A1FE4657AE50 /* Pods_IntervieWiz.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		BF93F37D2EB5D41D00CD5934 = {
 			isa = PBXGroup;
 			children = (
-				BF93F3882EB5D41D00CD5934 /* IntervieWiz */,
+				BFF085C62EC9DA5E006D1894 /* IntervieWiz */,
 				BF93F3872EB5D41D00CD5934 /* Products */,
+				CDD59DBD2A49AD6DF578BCEE /* Pods */,
+				6CFDB5C882088AF065BB5927 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -45,6 +76,15 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		CDD59DBD2A49AD6DF578BCEE /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				949253CED6901FD753EE042F /* Pods-IntervieWiz.debug.xcconfig */,
+				34926D84B4468C09C90E99F2 /* Pods-IntervieWiz.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -52,20 +92,20 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = BF93F3962EB5D41E00CD5934 /* Build configuration list for PBXNativeTarget "IntervieWiz" */;
 			buildPhases = (
+				2847302E71FDC0D70BB14D17 /* [CP] Check Pods Manifest.lock */,
 				BF93F3822EB5D41D00CD5934 /* Sources */,
 				BF93F3832EB5D41D00CD5934 /* Frameworks */,
 				BF93F3842EB5D41D00CD5934 /* Resources */,
+				D4C2EE49E31D5E19665364D5 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				BF93F3882EB5D41D00CD5934 /* IntervieWiz */,
+				BFF085C62EC9DA5E006D1894 /* IntervieWiz */,
 			);
 			name = IntervieWiz;
-			packageProductDependencies = (
-			);
 			productName = IntervieWiz;
 			productReference = BF93F3862EB5D41D00CD5934 /* IntervieWiz.app */;
 			productType = "com.apple.product-type.application";
@@ -113,6 +153,52 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		2847302E71FDC0D70BB14D17 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-IntervieWiz-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D4C2EE49E31D5E19665364D5 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-IntervieWiz/Pods-IntervieWiz-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-IntervieWiz/Pods-IntervieWiz-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-IntervieWiz/Pods-IntervieWiz-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		BF93F3822EB5D41D00CD5934 /* Sources */ = {
@@ -162,7 +248,7 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -225,7 +311,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -246,24 +332,30 @@
 		};
 		BF93F3972EB5D41E00CD5934 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 949253CED6901FD753EE042F /* Pods-IntervieWiz.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 82VA8J7GRM;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IntervieWiz/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs access to your microphone to capture your voice.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "This app needs access to speech recognition to record your interview answers.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = IntervieWiz.com.IntervieWiz;
+				PRODUCT_BUNDLE_IDENTIFIER = IntervieWiz.com.IntervieWiz123;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -273,24 +365,30 @@
 		};
 		BF93F3982EB5D41E00CD5934 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 34926D84B4468C09C90E99F2 /* Pods-IntervieWiz.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 82VA8J7GRM;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IntervieWiz/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs access to your microphone to capture your voice.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "This app needs access to speech recognition to record your interview answers.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = IntervieWiz.com.IntervieWiz;
+				PRODUCT_BUNDLE_IDENTIFIER = IntervieWiz.com.IntervieWiz123;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
