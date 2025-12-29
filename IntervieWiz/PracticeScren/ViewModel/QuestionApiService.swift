@@ -8,9 +8,7 @@
 import Foundation
 final class QuestionApiService {
 
-    private let OPENAI_API_KEY = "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"
-
-    
+    private let OPENAI_API_KEY = Bundle.main.infoDictionary?["OPENAI_API_KEY"] as? String
     func generateQuestions1(
            interviewType: InterviewType,
            domain: String?,

@@ -46,7 +46,7 @@ struct TechnologyCategories: Codable {
 }
 class SubTechnologyApiService {
     
-    let OPENAI_API_KEY = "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"
+    let OPENAI_API_KEY = Bundle.main.infoDictionary?["OPENAI_API_KEY"] as? String
     func fetchCategories(domain: String) async throws -> [String: [String]] {
 
         let prompt = """
@@ -82,23 +82,23 @@ class SubTechnologyApiService {
 
         let (responseData, _) = try await URLSession.shared.data(for: request)
 
-        // 1️⃣ Decode OpenAI wrapper
+        //  Decode OpenAI wrapper
         let openAIResponse = try JSONDecoder().decode(OpenAIChatResponse.self, from: responseData)
 
-        // 2️⃣ Extract content
+        //  Extract content
         let content = openAIResponse.choices.first?.message.content ?? "{}"
 
-        // 3️⃣ Clean JSON
+        //  Clean JSON
         let cleanJSON = content
             .replacingOccurrences(of: "```json", with: "")
             .replacingOccurrences(of: "```", with: "")
             .trimmingCharacters(in: .whitespacesAndNewlines)
 
-        // 4️⃣ Decode to model
+        //  Decode to model
         let categoryData = Data(cleanJSON.utf8)
         let categoriesModel = try JSONDecoder().decode(TechnologyCategories.self, from: categoryData)
          print(categoriesModel,"categoriesModel")
-        // 5️⃣ RETURN AS DICTIONARY ✅
+        //  RETURN AS DICTIONARY 
         return categoriesModel.categories
     }
 
